@@ -34,7 +34,7 @@ There are a few ways to store this extra information about the user's program:
 - Store it in a separate data structure or table (like a symbol table).
 - Transform the tree into an entirely new data structure that expresses the semantics of the code.
 
-It looks like everything up to this point—scanning, parsing, and static analysis—makes up the **front end** of a compiler, much like a front end in web applications has a matching back end.
+It looks like everything up to this point scanning, parsing, and static analysis—makes up the **front end** of a compiler, much like a front end in web applications has a matching back end.
 
 ## Intermediate Representations
 
